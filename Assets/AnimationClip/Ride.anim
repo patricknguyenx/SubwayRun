@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Ride
+  m_Legacy: 1
+  m_Compressed: 1
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves:
+  - m_Path: Bone Maghat Root/Bone Maghat 1
+    m_Times:
+      m_NumItems: 10
+      m_Data: 601c434c1c4400
+      m_BitSize: 5
+    m_Values:
+      m_NumItems: 10
+      m_Data: fb97de86fb77df86fbc7e286fbf7e386fb27e486fb57e186fbf7db86fbc7db86fb27dd86fb97de86
+    m_Slopes:
+      m_NumItems: 40
+      m_Range: 2.8254137
+      m_Start: -1.5194368
+      m_Data: 222d8aa22f8aa22e82222a8662268e21208ee22686e22b8ee22f92e22f92
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: Bone Maghat Root/Bone Maghat 1/Bone Maghat 2
+    m_Times:
+      m_NumItems: 10
+      m_Data: 601c434c1c4400
+      m_BitSize: 5
+    m_Values:
+      m_NumItems: 10
+      m_Data: fb979e74fb779f74fbc7a274f3f7a374f327a474fb57a17403f89b7403c89b74fb279d74fb979e74
+    m_Slopes:
+      m_NumItems: 40
+      m_Range: 2.8253312
+      m_Start: -1.5193837
+      m_Data: 222d8aa12f8aa12e82222a8662268e23208ee22686e22b8ee12f92e12f92
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: Bone Maghat Root/Bone Maghat 1/Bone Maghat 2/Bone Maghat 3
+    m_Times:
+      m_NumItems: 10
+      m_Data: 601c434c1c4400
+      m_BitSize: 5
+    m_Values:
+      m_NumItems: 10
+      m_Data: f397de89f377df89ebc7e289ebf7e389eb27e489eb57e189fbf7db89fbc7db89f327dd89f397de89
+    m_Slopes:
+      m_NumItems: 40
+      m_Range: 2.8246703
+      m_Start: -1.5190489
+      m_Data: 212d8aa12f8aa12e82222a8662268e23208ee22686e22b8ee12f92e12f92
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  - m_Path: Bone Maghat Root/Bone Maghat 1/Bone Maghat 2/Bone Maghat 3/Bone Maghat 4
+    m_Times:
+      m_NumItems: 10
+      m_Data: 601c434c1c4400
+      m_BitSize: 5
+    m_Values:
+      m_NumItems: 10
+      m_Data: 03989e8003789f8013b8a28013f8a3801318a4800b58a180fbf79b80f3c79b80fb279d8003989e80
+    m_Slopes:
+      m_NumItems: 40
+      m_Range: 2.8210514
+      m_Start: -1.5171107
+      m_Data: 232d8aa32f8aa32e82222a8661268e20208ee22686e32b8ee42f92e42f92
+      m_BitSize: 6
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  m_EulerCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves: []
+  m_FloatCurves: []
+  m_PPtrCurves: []
+  m_SampleRate: 30
+  m_WrapMode: 2
+  m_Bounds:
+    m_Center: {x: -2.9921532E-05, y: -0.03204906, z: 0.7080924}
+    m_Extent: {x: 0.800984, y: 0.29818326, z: 0.75088507}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_Events: []

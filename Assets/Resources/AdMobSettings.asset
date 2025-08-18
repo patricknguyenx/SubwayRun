@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 494551877, guid: a3b4613c963508d0f01bb09c339620ba, type: 3}
+  m_Name: AdMobSettings
+  m_EditorClassIdentifier:
+  appIdAndroid: ca-app-pub-7236887888095629~5737663713
+  appIdIos:
+  appIdAmazon:
+  bannerKeyAndroid: ca-app-pub-7236887888095629/9656727427
+  bannerKeyIos:
+  bannerKeyAmazon:
+  interstitialKeyAndroid: ca-app-pub-7236887888095629/3137736325
+  interstitialKeyIos:
+  interstitialKeyAmazon:
+  rewardedKeyAndroid: ca-app-pub-7236887888095629/8018489923
+  rewardedKeyIos:
+  rewardedKeyAmazon:
+  useBannerAdverts: 1
+  useInterstitialAdverts: 1
+  useRewardedAdverts: 1
+  verboseLogging: 0
+  useFullWidthBanners: 1
+  useTestAds: 0
+  useAmazonKeys: 0
+  customBannerWidthInPixels: 100
+  bannerAdPosition: 1
+  bannerAdOrientation: 0
+  editorAdShowSetting: 0
+  testDeviceIds: []

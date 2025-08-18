@@ -1,0 +1,1653 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1627314391669847
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4336544790069729}
+  - component: {fileID: 114359371211027472}
+  m_Layer: 0
+  m_Name: BoulderOutlineBackdata
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &4336544790069729
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1627314391669847}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114359371211027472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1627314391669847}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da36c695cb664e2f28d799f73baa9060, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  version: 2
+  lineHeight: 0.89
+  chars:
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0.89, z: 0}
+    p1: {x: 0, y: 0.89, z: 0}
+    uv0: {x: 0.42089844, y: 0.27734375, z: 0}
+    uv1: {x: 0.42089844, y: 0.27734375, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.17999999
+    channel: 0
+  - p0: {x: 0.02, y: 0.84, z: 0}
+    p1: {x: 0.42, y: 0.13999999, z: 0}
+    uv0: {x: 0.33691406, y: 0.67578125, z: 0}
+    uv1: {x: 0.37597656, y: 0.5390625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.21
+    channel: 0
+  - p0: {x: 0.02, y: 0.83, z: 0}
+    p1: {x: 0.48, y: 0.44, z: 0}
+    uv0: {x: 0.14160156, y: 0.27734375, z: 0}
+    uv1: {x: 0.18652344, y: 0.20117188, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.26
+    channel: 0
+  - p0: {x: 0.02, y: 0.83, z: 0}
+    p1: {x: 0.58, y: 0.15, z: 0}
+    uv0: {x: 0.62597656, y: 0.53515625, z: 0}
+    uv1: {x: 0.68066406, y: 0.40234375, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.35999998
+    channel: 0
+  - p0: {x: 0.01, y: 0.87, z: 0}
+    p1: {x: 0.56, y: 0.100000024, z: 0}
+    uv0: {x: 0.49023438, y: 0.99609375, z: 0}
+    uv1: {x: 0.5439453, y: 0.8457031, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.32999998
+    channel: 0
+  - p0: {x: 0.02, y: 0.84, z: 0}
+    p1: {x: 0.81, y: 0.13999999, z: 0}
+    uv0: {x: 0.08691406, y: 0.8183594, z: 0}
+    uv1: {x: 0.1640625, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.59
+    channel: 0
+  - p0: {x: 0.02, y: 0.84, z: 0}
+    p1: {x: 0.66999996, y: 0.13999999, z: 0}
+    uv0: {x: 0.3046875, y: 0.8183594, z: 0}
+    uv1: {x: 0.36816406, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.45
+    channel: 0
+  - p0: {x: 0.02, y: 0.83, z: 0}
+    p1: {x: 0.35999998, y: 0.44, z: 0}
+    uv0: {x: 0.18847656, y: 0.27734375, z: 0}
+    uv1: {x: 0.22167969, y: 0.20117188, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.14
+    channel: 0
+  - p0: {x: 0.02, y: 0.90999997, z: 0}
+    p1: {x: 0.45999998, y: 0.019999987, z: 0}
+    uv0: {x: 0.001953125, y: 0.99609375, z: 0}
+    uv1: {x: 0.044921875, y: 0.8222656, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.22
+    channel: 0
+  - p0: {x: -0.01, y: 0.90999997, z: 0}
+    p1: {x: 0.42999998, y: 0.019999987, z: 0}
+    uv0: {x: 0.046875, y: 0.99609375, z: 0}
+    uv1: {x: 0.08984375, y: 0.8222656, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.22
+    channel: 0
+  - p0: {x: 0.01, y: 0.84999996, z: 0}
+    p1: {x: 0.47, y: 0.37999997, z: 0}
+    uv0: {x: 0.93847656, y: 0.39648438, z: 0}
+    uv1: {x: 0.98339844, y: 0.3046875, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.25
+    channel: 0
+  - p0: {x: 0.01, y: 0.78, z: 0}
+    p1: {x: 0.58, y: 0.20999998, z: 0}
+    uv0: {x: 0.7636719, y: 0.39648438, z: 0}
+    uv1: {x: 0.81933594, y: 0.28515625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.35999998
+    channel: 0
+  - p0: {x: 0.01, y: 0.53999996, z: 0}
+    p1: {x: 0.41, y: 0.07999997, z: 0}
+    uv0: {x: 0.059570312, y: 0.27734375, z: 0}
+    uv1: {x: 0.09863281, y: 0.1875, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.19
+    channel: 0
+  - p0: {x: 0.01, y: 0.61, z: 0}
+    p1: {x: 0.45, y: 0.28000003, z: 0}
+    uv0: {x: 0.27734375, y: 0.27734375, z: 0}
+    uv1: {x: 0.3203125, y: 0.21289062, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.22999999
+    channel: 0
+  - p0: {x: 0.01, y: 0.53999996, z: 0}
+    p1: {x: 0.41, y: 0.13999997, z: 0}
+    uv0: {x: 0.10058594, y: 0.27734375, z: 0}
+    uv1: {x: 0.13964844, y: 0.19921875, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.19
+    channel: 0
+  - p0: {x: 0.01, y: 0.91999996, z: 0}
+    p1: {x: 0.59, y: 0.06999998, z: 0}
+    uv0: {x: 0.21289062, y: 0.99609375, z: 0}
+    uv1: {x: 0.26953125, y: 0.8300781, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.37
+    channel: 0
+  - p0: {x: 0.02, y: 0.84, z: 0}
+    p1: {x: 0.59, y: 0.13999999, z: 0}
+    uv0: {x: 0.17578125, y: 0.67578125, z: 0}
+    uv1: {x: 0.23144531, y: 0.5390625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.37
+    channel: 0
+  - p0: {x: 0.01, y: 0.87, z: 0}
+    p1: {x: 0.48999998, y: 0.15000002, z: 0}
+    uv0: {x: 0.69921875, y: 0.99609375, z: 0}
+    uv1: {x: 0.74609375, y: 0.85546875, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.34
+    channel: 0
+  - p0: {x: 0.01, y: 0.84, z: 0}
+    p1: {x: 0.59999996, y: 0.14999999, z: 0}
+    uv0: {x: 0.001953125, y: 0.53515625, z: 0}
+    uv1: {x: 0.059570312, y: 0.40039062, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: 0, y: 0.84, z: 0}
+    p1: {x: 0.58, y: 0.13999999, z: 0}
+    uv0: {x: 0.001953125, y: 0.67578125, z: 0}
+    uv1: {x: 0.05859375, y: 0.5390625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.35
+    channel: 0
+  - p0: {x: 0, y: 0.84, z: 0}
+    p1: {x: 0.59999996, y: 0.14999999, z: 0}
+    uv0: {x: 0.9267578, y: 0.67578125, z: 0}
+    uv1: {x: 0.98535156, y: 0.5410156, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.37
+    channel: 0
+  - p0: {x: 0, y: 0.83, z: 0}
+    p1: {x: 0.58, y: 0.14, z: 0}
+    uv0: {x: 0.061523438, y: 0.53515625, z: 0}
+    uv1: {x: 0.11816406, y: 0.40039062, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.35999998
+    channel: 0
+  - p0: {x: 0.02, y: 0.84, z: 0}
+    p1: {x: 0.59999996, y: 0.13999999, z: 0}
+    uv0: {x: 0.86816406, y: 0.8183594, z: 0}
+    uv1: {x: 0.9248047, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: 0, y: 0.83, z: 0}
+    p1: {x: 0.59999996, y: 0.15, z: 0}
+    uv0: {x: 0.5654297, y: 0.53515625, z: 0}
+    uv1: {x: 0.62402344, y: 0.40234375, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.35
+    channel: 0
+  - p0: {x: 0.02, y: 0.84999996, z: 0}
+    p1: {x: 0.59999996, y: 0.14999998, z: 0}
+    uv0: {x: 0.8095703, y: 0.8183594, z: 0}
+    uv1: {x: 0.86621094, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.37
+    channel: 0
+  - p0: {x: 0.02, y: 0.84, z: 0}
+    p1: {x: 0.59999996, y: 0.13999999, z: 0}
+    uv0: {x: 0.9267578, y: 0.8183594, z: 0}
+    uv1: {x: 0.98339844, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: 0.02, y: 0.74, z: 0}
+    p1: {x: 0.42, y: 0.14000002, z: 0}
+    uv0: {x: 0.8623047, y: 0.53515625, z: 0}
+    uv1: {x: 0.9013672, y: 0.41796875, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.19
+    channel: 0
+  - p0: {x: 0, y: 0.72999996, z: 0}
+    p1: {x: 0.42, y: 0.079999976, z: 0}
+    uv0: {x: 0.81933594, y: 0.53515625, z: 0}
+    uv1: {x: 0.86035156, y: 0.40820312, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.19
+    channel: 0
+  - p0: {x: 0.03, y: 0.71999997, z: 0}
+    p1: {x: 0.59999996, y: 0.14999998, z: 0}
+    uv0: {x: 0.6484375, y: 0.39648438, z: 0}
+    uv1: {x: 0.70410156, y: 0.28515625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: 0.03, y: 0.65999997, z: 0}
+    p1: {x: 0.59999996, y: 0.19999997, z: 0}
+    uv0: {x: 0.001953125, y: 0.27734375, z: 0}
+    uv1: {x: 0.057617188, y: 0.1875, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: 0.03, y: 0.71999997, z: 0}
+    p1: {x: 0.59999996, y: 0.14999998, z: 0}
+    uv0: {x: 0.7060547, y: 0.39648438, z: 0}
+    uv1: {x: 0.76171875, y: 0.28515625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: 0, y: 0.85999995, z: 0}
+    p1: {x: 0.53999996, y: 0.13999997, z: 0}
+    uv0: {x: 0.64453125, y: 0.99609375, z: 0}
+    uv1: {x: 0.6972656, y: 0.85546875, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.32
+    channel: 0
+  - p0: {x: 0.04, y: 0.84, z: 0}
+    p1: {x: 0.71, y: 0.13999999, z: 0}
+    uv0: {x: 0.23730469, y: 0.8183594, z: 0}
+    uv1: {x: 0.30273438, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.5
+    channel: 0
+  - p0: {x: -0.01, y: 0.83, z: 0}
+    p1: {x: 0.7, y: 0.14, z: 0}
+    uv0: {x: 0.5341797, y: 0.67578125, z: 0}
+    uv1: {x: 0.6035156, y: 0.5410156, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.45
+    channel: 0
+  - p0: {x: 0.03, y: 0.83, z: 0}
+    p1: {x: 0.64, y: 0.15, z: 0}
+    uv0: {x: 0.44335938, y: 0.53515625, z: 0}
+    uv1: {x: 0.5029297, y: 0.40234375, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.42
+    channel: 0
+  - p0: {x: 0.02, y: 0.84, z: 0}
+    p1: {x: 0.59, y: 0.13999999, z: 0}
+    uv0: {x: 0.11816406, y: 0.67578125, z: 0}
+    uv1: {x: 0.17382812, y: 0.5390625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.37
+    channel: 0
+  - p0: {x: 0.03, y: 0.83, z: 0}
+    p1: {x: 0.65999997, y: 0.15, z: 0}
+    uv0: {x: 0.3798828, y: 0.53515625, z: 0}
+    uv1: {x: 0.44140625, y: 0.40234375, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.44
+    channel: 0
+  - p0: {x: 0.03, y: 0.83, z: 0}
+    p1: {x: 0.57, y: 0.15, z: 0}
+    uv0: {x: 0.6826172, y: 0.53515625, z: 0}
+    uv1: {x: 0.73535156, y: 0.40234375, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.35
+    channel: 0
+  - p0: {x: 0.03, y: 0.84, z: 0}
+    p1: {x: 0.53999996, y: 0.14999999, z: 0}
+    uv0: {x: 0.2890625, y: 0.53515625, z: 0}
+    uv1: {x: 0.3388672, y: 0.40039062, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.29999998
+    channel: 0
+  - p0: {x: 0.02, y: 0.84, z: 0}
+    p1: {x: 0.65999997, y: 0.13999999, z: 0}
+    uv0: {x: 0.3701172, y: 0.8183594, z: 0}
+    uv1: {x: 0.4326172, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.45
+    channel: 0
+  - p0: {x: 0.03, y: 0.84, z: 0}
+    p1: {x: 0.65, y: 0.14999999, z: 0}
+    uv0: {x: 0.8017578, y: 0.67578125, z: 0}
+    uv1: {x: 0.8623047, y: 0.5410156, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.44
+    channel: 0
+  - p0: {x: 0.03, y: 0.84, z: 0}
+    p1: {x: 0.41, y: 0.14999999, z: 0}
+    uv0: {x: 0.3408203, y: 0.53515625, z: 0}
+    uv1: {x: 0.3779297, y: 0.40039062, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.19999999
+    channel: 0
+  - p0: {x: 0, y: 0.84, z: 0}
+    p1: {x: 0.47, y: 0.13999999, z: 0}
+    uv0: {x: 0.2890625, y: 0.67578125, z: 0}
+    uv1: {x: 0.33496094, y: 0.5390625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.26
+    channel: 0
+  - p0: {x: 0.03, y: 0.84, z: 0}
+    p1: {x: 0.65999997, y: 0.13999999, z: 0}
+    uv0: {x: 0.56347656, y: 0.8183594, z: 0}
+    uv1: {x: 0.625, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.42
+    channel: 0
+  - p0: {x: 0.03, y: 0.84, z: 0}
+    p1: {x: 0.56, y: 0.14999999, z: 0}
+    uv0: {x: 0.23535156, y: 0.53515625, z: 0}
+    uv1: {x: 0.28710938, y: 0.40039062, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.32
+    channel: 0
+  - p0: {x: 0, y: 0.83, z: 0}
+    p1: {x: 0.75, y: 0.14, z: 0}
+    uv0: {x: 0.45898438, y: 0.67578125, z: 0}
+    uv1: {x: 0.53222656, y: 0.5410156, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.53
+    channel: 0
+  - p0: {x: 0.03, y: 0.84, z: 0}
+    p1: {x: 0.7, y: 0.14999999, z: 0}
+    uv0: {x: 0.60546875, y: 0.67578125, z: 0}
+    uv1: {x: 0.67089844, y: 0.5410156, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.48999998
+    channel: 0
+  - p0: {x: 0.02, y: 0.84, z: 0}
+    p1: {x: 0.72999996, y: 0.13999999, z: 0}
+    uv0: {x: 0.16601562, y: 0.8183594, z: 0}
+    uv1: {x: 0.23535156, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.51
+    channel: 0
+  - p0: {x: 0.03, y: 0.84, z: 0}
+    p1: {x: 0.59999996, y: 0.14999999, z: 0}
+    uv0: {x: 0.17773438, y: 0.53515625, z: 0}
+    uv1: {x: 0.23339844, y: 0.40039062, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.37
+    channel: 0
+  - p0: {x: 0.02, y: 0.84999996, z: 0}
+    p1: {x: 0.74, y: 0.07999998, z: 0}
+    uv0: {x: 0.41796875, y: 0.99609375, z: 0}
+    uv1: {x: 0.48828125, y: 0.8457031, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.51
+    channel: 0
+  - p0: {x: 0.03, y: 0.83, z: 0}
+    p1: {x: 0.65, y: 0.14, z: 0}
+    uv0: {x: 0.8642578, y: 0.67578125, z: 0}
+    uv1: {x: 0.9248047, y: 0.5410156, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.41
+    channel: 0
+  - p0: {x: 0.01, y: 0.84, z: 0}
+    p1: {x: 0.56, y: 0.13999999, z: 0}
+    uv0: {x: 0.23339844, y: 0.67578125, z: 0}
+    uv1: {x: 0.28710938, y: 0.5390625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.32999998
+    channel: 0
+  - p0: {x: 0, y: 0.84, z: 0}
+    p1: {x: 0.57, y: 0.14999999, z: 0}
+    uv0: {x: 0.12011719, y: 0.53515625, z: 0}
+    uv1: {x: 0.17578125, y: 0.40039062, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.34
+    channel: 0
+  - p0: {x: 0.03, y: 0.84, z: 0}
+    p1: {x: 0.64, y: 0.13999999, z: 0}
+    uv0: {x: 0.6269531, y: 0.8183594, z: 0}
+    uv1: {x: 0.68652344, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.42999998
+    channel: 0
+  - p0: {x: 0, y: 0.84, z: 0}
+    p1: {x: 0.63, y: 0.14999999, z: 0}
+    uv0: {x: 0.73828125, y: 0.67578125, z: 0}
+    uv1: {x: 0.7998047, y: 0.5410156, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.39
+    channel: 0
+  - p0: {x: 0, y: 0.84, z: 0}
+    p1: {x: 0.81, y: 0.14999999, z: 0}
+    uv0: {x: 0.3779297, y: 0.67578125, z: 0}
+    uv1: {x: 0.45703125, y: 0.5410156, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.57
+    channel: 0
+  - p0: {x: -0.01, y: 0.84, z: 0}
+    p1: {x: 0.63, y: 0.13999999, z: 0}
+    uv0: {x: 0.4345703, y: 0.8183594, z: 0}
+    uv1: {x: 0.4970703, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: -0.01, y: 0.84, z: 0}
+    p1: {x: 0.63, y: 0.13999999, z: 0}
+    uv0: {x: 0.49902344, y: 0.8183594, z: 0}
+    uv1: {x: 0.56152344, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.39
+    channel: 0
+  - p0: {x: 0, y: 0.83, z: 0}
+    p1: {x: 0.59999996, y: 0.15, z: 0}
+    uv0: {x: 0.5048828, y: 0.53515625, z: 0}
+    uv1: {x: 0.56347656, y: 0.40234375, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.35999998
+    channel: 0
+  - p0: {x: 0.03, y: 0.9, z: 0}
+    p1: {x: 0.39999998, y: 0.029999996, z: 0}
+    uv0: {x: 0.091796875, y: 0.99609375, z: 0}
+    uv1: {x: 0.12792969, y: 0.8261719, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.17
+    channel: 0
+  - p0: {x: 0.01, y: 0.91999996, z: 0}
+    p1: {x: 0.59, y: 0.06999998, z: 0}
+    uv0: {x: 0.27148438, y: 0.99609375, z: 0}
+    uv1: {x: 0.328125, y: 0.8300781, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.37
+    channel: 0
+  - p0: {x: 0.01, y: 0.9, z: 0}
+    p1: {x: 0.38, y: 0.029999996, z: 0}
+    uv0: {x: 0.12988281, y: 0.99609375, z: 0}
+    uv1: {x: 0.16601562, y: 0.8261719, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.17
+    channel: 0
+  - p0: {x: 0, y: 0.83, z: 0}
+    p1: {x: 0.63, y: 0.35999998, z: 0}
+    uv0: {x: 0.875, y: 0.39648438, z: 0}
+    uv1: {x: 0.93652344, y: 0.3046875, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: 0, y: 0.29999998, z: 0}
+    p1: {x: 0.55, y: 0.019999988, z: 0}
+    uv0: {x: 0.36523438, y: 0.27734375, z: 0}
+    uv1: {x: 0.4189453, y: 0.22265625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.32
+    channel: 0
+  - p0: {x: -0.04, y: 0.85999995, z: 0}
+    p1: {x: 0.38, y: 0.53, z: 0}
+    uv0: {x: 0.32226562, y: 0.27734375, z: 0}
+    uv1: {x: 0.36328125, y: 0.21289062, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.17999999
+    channel: 0
+  - p0: {x: 0.02, y: 0.72999996, z: 0}
+    p1: {x: 0.59999996, y: 0.13999997, z: 0}
+    uv0: {x: 0.001953125, y: 0.39648438, z: 0}
+    uv1: {x: 0.05859375, y: 0.28125, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.39
+    channel: 0
+  - p0: {x: 0.03, y: 0.84999996, z: 0}
+    p1: {x: 0.63, y: 0.13999999, z: 0}
+    uv0: {x: 0.7480469, y: 0.99609375, z: 0}
+    uv1: {x: 0.8066406, y: 0.8574219, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.41
+    channel: 0
+  - p0: {x: 0.02, y: 0.72999996, z: 0}
+    p1: {x: 0.58, y: 0.13999997, z: 0}
+    uv0: {x: 0.17675781, y: 0.39648438, z: 0}
+    uv1: {x: 0.23144531, y: 0.28125, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.34
+    channel: 0
+  - p0: {x: 0.02, y: 0.84999996, z: 0}
+    p1: {x: 0.61, y: 0.13999999, z: 0}
+    uv0: {x: 0.80859375, y: 0.99609375, z: 0}
+    uv1: {x: 0.86621094, y: 0.8574219, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.41
+    channel: 0
+  - p0: {x: 0.02, y: 0.72999996, z: 0}
+    p1: {x: 0.59, y: 0.13999997, z: 0}
+    uv0: {x: 0.119140625, y: 0.39648438, z: 0}
+    uv1: {x: 0.17480469, y: 0.28125, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.35999998
+    channel: 0
+  - p0: {x: 0, y: 0.85999995, z: 0}
+    p1: {x: 0.45999998, y: 0.14999998, z: 0}
+    uv0: {x: 0.001953125, y: 0.8183594, z: 0}
+    uv1: {x: 0.046875, y: 0.6796875, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.21
+    channel: 0
+  - p0: {x: 0.01, y: 0.75, z: 0}
+    p1: {x: 0.59, y: 0.030000016, z: 0}
+    uv0: {x: 0.5859375, y: 0.99609375, z: 0}
+    uv1: {x: 0.6425781, y: 0.85546875, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.37
+    channel: 0
+  - p0: {x: 0.03, y: 0.85999995, z: 0}
+    p1: {x: 0.59, y: 0.14999998, z: 0}
+    uv0: {x: 0.9267578, y: 0.99609375, z: 0}
+    uv1: {x: 0.9814453, y: 0.8574219, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: 0.02, y: 0.89, z: 0}
+    p1: {x: 0.41, y: 0.15, z: 0}
+    uv0: {x: 0.54589844, y: 0.99609375, z: 0}
+    uv1: {x: 0.5839844, y: 0.8515625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.19
+    channel: 0
+  - p0: {x: -0.04, y: 0.89, z: 0}
+    p1: {x: 0.39999998, y: 0.030000005, z: 0}
+    uv0: {x: 0.16796875, y: 0.99609375, z: 0}
+    uv1: {x: 0.2109375, y: 0.828125, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.19
+    channel: 0
+  - p0: {x: 0.03, y: 0.84999996, z: 0}
+    p1: {x: 0.61, y: 0.13999999, z: 0}
+    uv0: {x: 0.86816406, y: 0.99609375, z: 0}
+    uv1: {x: 0.9248047, y: 0.8574219, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.37
+    channel: 0
+  - p0: {x: 0.03, y: 0.85999995, z: 0}
+    p1: {x: 0.39999998, y: 0.14999998, z: 0}
+    uv0: {x: 0.048828125, y: 0.8183594, z: 0}
+    uv1: {x: 0.08496094, y: 0.6796875, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.19
+    channel: 0
+  - p0: {x: 0.03, y: 0.72999996, z: 0}
+    p1: {x: 0.75, y: 0.14999998, z: 0}
+    uv0: {x: 0.2841797, y: 0.39648438, z: 0}
+    uv1: {x: 0.3544922, y: 0.28320312, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.53999996
+    channel: 0
+  - p0: {x: 0.03, y: 0.72999996, z: 0}
+    p1: {x: 0.59, y: 0.14999998, z: 0}
+    uv0: {x: 0.4873047, y: 0.39648438, z: 0}
+    uv1: {x: 0.5419922, y: 0.28320312, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: 0.02, y: 0.72999996, z: 0}
+    p1: {x: 0.62, y: 0.13999997, z: 0}
+    uv0: {x: 0.9033203, y: 0.53515625, z: 0}
+    uv1: {x: 0.96191406, y: 0.41992188, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.39999998
+    channel: 0
+  - p0: {x: 0.03, y: 0.72999996, z: 0}
+    p1: {x: 0.63, y: 0.029999975, z: 0}
+    uv0: {x: 0.68847656, y: 0.8183594, z: 0}
+    uv1: {x: 0.7470703, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.41
+    channel: 0
+  - p0: {x: 0.02, y: 0.72999996, z: 0}
+    p1: {x: 0.62, y: 0.029999975, z: 0}
+    uv0: {x: 0.74902344, y: 0.8183594, z: 0}
+    uv1: {x: 0.8076172, y: 0.6816406, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.41
+    channel: 0
+  - p0: {x: 0.03, y: 0.72999996, z: 0}
+    p1: {x: 0.5, y: 0.14999998, z: 0}
+    uv0: {x: 0.60058594, y: 0.39648438, z: 0}
+    uv1: {x: 0.6464844, y: 0.28320312, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.26
+    channel: 0
+  - p0: {x: 0.01, y: 0.72999996, z: 0}
+    p1: {x: 0.51, y: 0.13999997, z: 0}
+    uv0: {x: 0.23339844, y: 0.39648438, z: 0}
+    uv1: {x: 0.28222656, y: 0.28125, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.29999998
+    channel: 0
+  - p0: {x: 0, y: 0.81, z: 0}
+    p1: {x: 0.45999998, y: 0.14000002, z: 0}
+    uv0: {x: 0.7373047, y: 0.53515625, z: 0}
+    uv1: {x: 0.78222656, y: 0.40429688, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.22
+    channel: 0
+  - p0: {x: 0.03, y: 0.71999997, z: 0}
+    p1: {x: 0.59, y: 0.13999999, z: 0}
+    uv0: {x: 0.5439453, y: 0.39648438, z: 0}
+    uv1: {x: 0.5986328, y: 0.28320312, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: -0.01, y: 0.72999996, z: 0}
+    p1: {x: 0.57, y: 0.14999998, z: 0}
+    uv0: {x: 0.42871094, y: 0.39648438, z: 0}
+    uv1: {x: 0.48535156, y: 0.28320312, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.32
+    channel: 0
+  - p0: {x: -0.01, y: 0.72999996, z: 0}
+    p1: {x: 0.71, y: 0.14999998, z: 0}
+    uv0: {x: 0.3564453, y: 0.39648438, z: 0}
+    uv1: {x: 0.4267578, y: 0.28320312, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.47
+    channel: 0
+  - p0: {x: 0, y: 0.72999996, z: 0}
+    p1: {x: 0.58, y: 0.13999997, z: 0}
+    uv0: {x: 0.060546875, y: 0.39648438, z: 0}
+    uv1: {x: 0.1171875, y: 0.28125, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.34
+    channel: 0
+  - p0: {x: -0.01, y: 0.72999996, z: 0}
+    p1: {x: 0.56, y: 0.029999975, z: 0}
+    uv0: {x: 0.060546875, y: 0.67578125, z: 0}
+    uv1: {x: 0.11621094, y: 0.5390625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.31
+    channel: 0
+  - p0: {x: 0.01, y: 0.71999997, z: 0}
+    p1: {x: 0.53999996, y: 0.14999998, z: 0}
+    uv0: {x: 0.82128906, y: 0.39648438, z: 0}
+    uv1: {x: 0.8730469, y: 0.28515625, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.31
+    channel: 0
+  - p0: {x: 0.02, y: 0.90999997, z: 0}
+    p1: {x: 0.45, y: 0.069999985, z: 0}
+    uv0: {x: 0.33007812, y: 0.99609375, z: 0}
+    uv1: {x: 0.3720703, y: 0.83203125, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.22999999
+    channel: 0
+  - p0: {x: 0.02, y: 0.82, z: 0}
+    p1: {x: 0.35999998, y: 0.15, z: 0}
+    uv0: {x: 0.7841797, y: 0.53515625, z: 0}
+    uv1: {x: 0.8173828, y: 0.40429688, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.14
+    channel: 0
+  - p0: {x: 0.02, y: 0.90999997, z: 0}
+    p1: {x: 0.45, y: 0.069999985, z: 0}
+    uv0: {x: 0.37402344, y: 0.99609375, z: 0}
+    uv1: {x: 0.41601562, y: 0.83203125, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.22999999
+    channel: 0
+  - p0: {x: 0.04, y: 0.61, z: 0}
+    p1: {x: 0.57, y: 0.26000002, z: 0}
+    uv0: {x: 0.22363281, y: 0.27734375, z: 0}
+    uv1: {x: 0.27539062, y: 0.20898438, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.38
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0, y: 0, z: 0}
+    p1: {x: 0, y: 0, z: 0}
+    uv0: {x: 0, y: 0, z: 0}
+    uv1: {x: 0, y: 0, z: 0}
+    flipped: 0
+    gradientUv:
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    - {x: 0, y: 0}
+    advance: 0
+    channel: 0
+  - p0: {x: 0.01, y: 0.84, z: 0}
+    p1: {x: 0.65999997, y: 0.14999999, z: 0}
+    uv0: {x: 0.67285156, y: 0.67578125, z: 0}
+    uv1: {x: 0.7363281, y: 0.5410156, z: 0}
+    flipped: 0
+    gradientUv: []
+    advance: 0.44
+    channel: 0
+  charDictKeys:
+  charDictValues: []
+  fontPlatforms: []
+  fontPlatformGUIDs: []
+  hasPlatformData: 0
+  managedFont: 0
+  needMaterialInstance: 0
+  isPacked: 0
+  premultipliedAlpha: 0
+  spriteCollection: {fileID: 0}
+  useDictionary: 0
+  kerning: []
+  largestWidth: 0.59
+  material: {fileID: 2100000, guid: f71fd104646133b45b150432924f674b, type: 2}
+  gradientTexture: {fileID: 0}
+  textureGradients: 0
+  gradientCount: 1
+  texelSize: {x: 0.01, y: 0.01}
+  invOrthoSize: 2
+  halfTargetHeight: 50
